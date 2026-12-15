@@ -120,6 +120,25 @@
           }
         }
       ]
+    },
+    {
+      "name": "QuPath Skill Builder",
+      "description": "Build and fill skills for QuPath LLM Assistant: turn web pages, wiki pages (e.g. Libre Pathology), PDF/DOCX documents and QuPath images into reviewed reference cards and example images.",
+      "author": "cpathunimol-cmyk",
+      "homepage": "https://github.com/cpathunimol-cmyk/qupath-extension-skill-builder",
+      "starred": false,
+      "releases": [
+        {
+          "name": "v0.1.0",
+          "main_url": "https://github.com/cpathunimol-cmyk/qupath-extension-skill-builder/releases/download/v0.1.0/qupath-extension-skill-builder-0.1.0-all.jar",
+          "javadoc_urls": [
+            "https://github.com/cpathunimol-cmyk/qupath-extension-skill-builder/releases/download/v0.1.0/qupath-extension-skill-builder-0.1.0-javadoc.jar"
+          ],
+          "version_range": {
+            "min": "v0.7.0"
+          }
+        }
+      ]
     }
   ]
 }

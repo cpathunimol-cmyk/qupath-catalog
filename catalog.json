@@ -4,11 +4,21 @@
   "extensions": [
     {
       "name": "QuPath Claude Code extension",
-      "description": "QuPath LLM Assistant: ask an LLM (Claude Code, or a local model via Ollama or colibri) about the current image/project and generate Groovy scripts.",
+      "description": "QuPath LLM Assistant: ask an LLM (Claude Code, or a local model via Ollama, colibri or AnythingLLM) about the current image/project and generate Groovy scripts.",
       "author": "cpathunimol-cmyk",
       "homepage": "https://github.com/cpathunimol-cmyk/qupath-extension-claude",
       "starred": false,
       "releases": [
+        {
+          "name": "v0.2.0",
+          "main_url": "https://github.com/cpathunimol-cmyk/qupath-extension-claude/releases/download/v0.2.0/qupath-extension-claude-0.2.0.jar",
+          "javadoc_urls": [
+            "https://github.com/cpathunimol-cmyk/qupath-extension-claude/releases/download/v0.2.0/qupath-extension-claude-0.2.0-javadoc.jar"
+          ],
+          "version_range": {
+            "min": "v0.7.0"
+          }
+        },
         {
           "name": "v0.1.10",
           "main_url": "https://github.com/cpathunimol-cmyk/qupath-extension-claude/releases/download/v0.1.10/qupath-extension-claude-0.1.10.jar",

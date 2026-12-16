@@ -10,6 +10,16 @@
       "starred": false,
       "releases": [
         {
+          "name": "v0.2.1",
+          "main_url": "https://github.com/cpathunimol-cmyk/qupath-extension-claude/releases/download/v0.2.1/qupath-extension-claude-0.2.1.jar",
+          "javadoc_urls": [
+            "https://github.com/cpathunimol-cmyk/qupath-extension-claude/releases/download/v0.2.1/qupath-extension-claude-0.2.1-javadoc.jar"
+          ],
+          "version_range": {
+            "min": "v0.7.0"
+          }
+        },
+        {
           "name": "v0.2.0",
           "main_url": "https://github.com/cpathunimol-cmyk/qupath-extension-claude/releases/download/v0.2.0/qupath-extension-claude-0.2.0.jar",
           "javadoc_urls": [
